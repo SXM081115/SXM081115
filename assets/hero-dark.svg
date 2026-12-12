@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="272" viewBox="0 0 860 272" role="img" aria-label="你好，我是蜃晞芒。macOS 工具、设备适配、游戏工具与腕上探索。">
+<title>你好，我是蜃晞芒。macOS 工具、设备适配、游戏工具与腕上探索。</title><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif"><defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30264c"/><stop offset="1" stop-color="#153b43"/></linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7a2ff"/><stop offset="1" stop-color="#73d9db"/></linearGradient>
+    </defs>
+    <rect x=".5" y=".5" width="859" height="271" rx="24" fill="#172133" stroke="#2b3850"/>
+    <rect x="577" y="1" width="282" height="270" rx="24" fill="url(#wash)" opacity=".65"/>
+    <path d="M578 1h24v270h-24z" fill="#172133"/>
+    <g transform="translate(718,133)" fill="none" stroke="url(#orbit)">
+      <circle r="79" stroke-width="1" opacity=".35"/><circle r="108" stroke-width="1" opacity=".16"/>
+      <ellipse rx="104" ry="37" transform="rotate(-33)" stroke-width="1.5" opacity=".65"/>
+      <rect x="-45" y="-45" width="90" height="90" rx="25" transform="rotate(-10)" fill="#111827" stroke="#2b3850"/>
+      <circle cx="84" cy="-50" r="5" fill="#73d9db" stroke="none"/>
+      <circle cx="-52" cy="-60" r="3" fill="#b7a2ff" stroke="none"/>
+    </g>
+    <text x="718" y="142" font-size="24" font-weight="700" fill="#edf2fc" text-anchor="middle">SXM</text>
+    <text x="36" y="44" font-size="11" font-weight="600" fill="#a6b4ca" letter-spacing="2">SXM081115  /  PERSONAL SPACE</text>
+    <text x="36" y="101" font-size="35" font-weight="700" fill="#edf2fc" >你好，我是蜃晞芒。</text>
+    <text x="36" y="137" font-size="21" font-weight="400" fill="#a6b4ca" >把想法做成作品。</text>
+    <text x="36" y="175" font-size="15" font-weight="400" fill="#a6b4ca" >macOS 工具 · 设备适配 · 游戏工具 · 腕上探索</text>
+    <rect x="36" y="211" width="74" height="26" rx="13" fill="#30264c"/><text x="48" y="228.5" font-size="12" font-weight="550" fill="#b7a2ff" >BUILD</text><rect x="120" y="211" width="84" height="26" rx="13" fill="#153b43"/><text x="132" y="228.5" font-size="12" font-weight="550" fill="#73d9db" >TINKER</text><rect x="214" y="211" width="80" height="26" rx="13" fill="#223357"/><text x="226" y="228.5" font-size="12" font-weight="550" fill="#9ab8ff" >SHARE</text></g></svg>
